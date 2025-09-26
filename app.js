@@ -1,4 +1,5 @@
 
+// Exercise 1
 const maxOfTwoNumbers = (x, y) => {
   if (x >= y) {
     return x;
@@ -8,77 +9,97 @@ const maxOfTwoNumbers = (x, y) => {
 }
 
 console.log('Exercise 1 Result:', maxOfTwoNumbers(3, 9));
-// Exercise 1
-
-
-function isAdult(x){
-    if (x>=18){
-        return "adult"
-    } else{
-        return "minor"
-    }
-}
-console.log(isAdult (10))
 
 // Exercise 2
+function isAdult(age){
+if (age>=18)
+  return "Adult"
+else{
+  return "Minor"
+}
+}
+console.log(isAdult(10))
+console.log(isAdult(20))
 
+// Exercise 3
 function isCharAVowel(letter){
-    if (letter==="a" || 
-        letter==="e" ||
-        letter==="i" ||
-        letter==="o" ||
-        letter==="u"){
-        return "true";
-    }
-    else{
-        return "false";
-    }
-}
+  if(letter==='a'||
+     letter==='e'||
+     letter==='i'||
+     letter==='o'||
+     letter==='u')
+      return true
 
-console.log(isCharAVowel("e"))
-// 
+     else{
+      return false
+     }
+    } 
+
+console.log(isCharAVowel('a'))
+console.log(isCharAVowel('b'))
+
+//Exercise 4
+
+
 function generateEmail(name, domain){
-    return `${name}${domain}`;
+    return name + "@" + domain;
 }
-console.log(generateEmail('johnsmith', '@example.com'))
-function greetUser(name) {
-  const now = new Date();
-  const hour = now.getHours();
+console.log(generateEmail('johnsmith', 'example.com'))
 
-//   let timeOfDay;
+// Exercise 5
+function greetUser(name, timeOfDay){
+  return `Good ${timeOfDay}, ${name}!`
 
-//   if (hour < 12) {
-//     timeOfDay = 'morning';
-//   } else if (hour < 18) {
-//     timeOfDay = 'afternoon';
-//   } else {
-//     timeOfDay = 'evening';
-//   }
+}
 
-//   return `Good ${timeOfDay}, ${name}!`;
-// }
+console.log(greetUser("Sam", "morning"));
 
-// console.log(greetUser('Sam'));
-// 
-// function greetUser(name, timeOfDay){
-//   return `Good ${timeOfDay}, ${name}!`
 
-// }
-// //
-// console.log(greetUser("Sam", "morning"));
 
-const maxOfThree = function(num1, num2, num3){
-  if(num1 >= num2 && num1 >= num3 ) {
-    return num1;
-  } else if(num2 >= num1 && num 2>= num3){
-    return num2
-  } else{
-    return num3
+// Exercise 6
+function maxOfThree(x, y, z){
+if(x>=y && x>=z)
+    return x
+ else if(y>=x && y>=z){
+    return y 
+ }
+ else(z>=y, z>=x);{
+    return z
+ }
+ }
+
+ console.log('Exercise 6 Result:', maxOfThree(5, 10, 8));
+
+// Excercise 7
+function calculateTip(billAmount, tipPercent) {
+  return billAmount * (tipPercent / 100);
+}
+
+console.log("Exercise 7 result:", calculateTip(50, 20)); // 10
+
+// exercise 8
+function convertTemperature(temp, scale) {
+  if (scale === 'C') {
+    return (temp * 9/5) + 32;
+  } else if (scale === 'F') {
+     return (temp - 32) * 5/9;
   }
-}
+  }
+console.log("Exercise result (32°C to F):", convertTemperature(32, 'C')); // 89.6
+console.log("Exercise result (32°F to C):", convertTemperature(32, 'F')); // 0
 
-function userName(firstName, lastName){
-  return
+// exercise 9
+function basicCalculator(num1, num2, operation){
+if (operation === 'add'){
+    return num1+num2
+}else if(operation==='subtract'){
+    return num1-num2
+}else if(operation==='multiply'){
+    return num1*num2
+}else if (operation==='divide'){
+    return num1/num2
 }
-firstName.substring(0, 3) +
-lastName.substring(0, 3) +]
+}
+console.log('Exercise 9 Result:', basicCalculator(10, 5, "subtract"));
+
+
